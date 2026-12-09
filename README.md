@@ -38,4 +38,5 @@ The code stays simple on purpose — here's what to set up before going live: Th
 
 ## Further reading
 
+- [Gaming Logs: 5 Production App Logging Stack Checks for Structured JSON Search](docs/gaming-logs-5-production-app-logging-stack-checks-1it7bi.md)
 - [Hosted Log Aggregation for Next.js and Node APIs (with Rollout Recovery)](docs/hosted-log-aggregation-for-next-js-and-node-apis-evkwx6.md)
